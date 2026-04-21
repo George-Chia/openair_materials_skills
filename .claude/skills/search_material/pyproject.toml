@@ -1,0 +1,22 @@
+[project]
+name = "mp-material-search"
+version = "0.1.0"
+description = "Search and filter 2D semiconductor materials from Materials Project"
+requires-python = ">=3.9"
+dependencies = [
+    "mp-api>=0.37.0",
+    "pymatgen>=2023.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]

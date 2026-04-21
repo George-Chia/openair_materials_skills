@@ -1,0 +1,2470 @@
+{
+  "目标材料": {
+    "化学式": "Ag2PSe3",
+    "结构原型": null,
+    "是否二维": false,
+    "是否半导体": true
+  },
+  "实验室约束": {
+    "最高允许温度_摄氏": 1000,
+    "最小降温速率_℃每小时": 0.5,
+    "最大降温速率_℃每小时": 300,
+    "最长单次实验时长_h": 200
+  },
+  "参与统计的样本数": {
+    "总配方条数": 53,
+    "有尺寸信息的条数": 1
+  },
+  "参数窗口": {
+    "升温到次高温时间_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 2,
+        "最小值": 11.5,
+        "最大值": 20.0,
+        "P10": 12.35,
+        "P90": 19.15,
+        "平均值": 15.75,
+        "标准差": 4.25
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 12.35,
+        "上限": 19.15
+      },
+      "推荐默认值": 15.75,
+      "代表性配方ID列表": []
+    },
+    "籽晶": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Not specified",
+          "样本数": 16,
+          "加权支持度": 16.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0421",
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "Pyramidal and black GaN single crystals",
+          "样本数": 4,
+          "加权支持度": 4.0,
+          "代表性配方ID列表": [
+            "rec_0068",
+            "rec_0091",
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "No",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0860"
+          ]
+        },
+        {
+          "取值": "GaN point seed",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0233",
+            "rec_0538"
+          ]
+        },
+        {
+          "取值": "Point-seed-GaN (PS-GaN)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0001"
+          ]
+        },
+        {
+          "取值": "GaN crystals (0.67 mm, 1.5 mm, 0.7 mm used in various runs)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0003"
+          ]
+        },
+        {
+          "取值": "2in GaN thin film grown on a sapphire substrate by MOCVD",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0004"
+          ]
+        },
+        {
+          "取值": "HVPE-grown bulk GaN boule",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "GaN seed",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0011"
+          ]
+        },
+        {
+          "取值": "point-seed-GaN (PS-GaN)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0017"
+          ]
+        },
+        {
+          "取值": "Free-standing c-plane GaN crystals",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "a-plane GaN substrates",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0140"
+          ]
+        },
+        {
+          "取值": "GaN point seeds",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0208"
+          ]
+        },
+        {
+          "取值": "{1011}-plane GaN",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "GaN thin films on sapphire",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "3 in diameter GaN crystal grown by HVPE",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0829"
+          ]
+        },
+        {
+          "取值": "GaN-on-sapphire templates",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "Colorless transparent prismatic GaN single crystals",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0862"
+          ]
+        },
+        {
+          "取值": "GaN substrate",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0871"
+          ]
+        },
+        {
+          "取值": "18-mm-thick GaN film grown on a sapphire (0001) substrate",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "c-plane HVPE GaN seed",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "None",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0253"
+          ]
+        },
+        {
+          "取值": "c-GaN template",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "c-GaN (0001) films (~10 μm thick) on sapphire (0001)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0105"
+          ]
+        },
+        {
+          "取值": "c-plane GaN freestanding substrates (Ga-face)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "MOCVD or HVPE grown GaN seed",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0203"
+          ]
+        },
+        {
+          "取值": "1-cm2 multipoint-seed-GaN substrates (MPS-GaN sub.)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "point-seed-GaN (PS-GaN) substrate",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0631"
+          ]
+        },
+        {
+          "取值": "10×10 mm2 area HVPE-GaN crystal",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        },
+        {
+          "取值": "c-plane HVPE-GaN substrate",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "MPS substrates (GaN point seeds on sapphire)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0868"
+          ]
+        },
+        {
+          "取值": "controlled seeding technique",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0026"
+          ]
+        }
+      ],
+      "推荐默认取值": "Not specified"
+    },
+    "最高温段保温时间_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 43,
+        "最小值": 1.0,
+        "最大值": 240.0,
+        "P10": 6.8,
+        "P90": 146.8,
+        "平均值": 84.19,
+        "标准差": 59.33
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 6.8,
+        "上限": 146.8
+      },
+      "推荐默认值": 96.0,
+      "代表性配方ID列表": [
+        "rec_0001",
+        "rec_0003",
+        "rec_0068"
+      ]
+    },
+    "冷却速率_至室温_标签": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "炉冷",
+          "样本数": 29,
+          "加权支持度": 29.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0421",
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "快冷",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0673",
+            "rec_0016"
+          ]
+        }
+      ],
+      "推荐默认取值": "炉冷"
+    },
+    "容器": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Alumina crucible",
+          "样本数": 7,
+          "加权支持度": 7.0,
+          "代表性配方ID列表": [
+            "rec_0004",
+            "rec_0068",
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "Crucible",
+          "样本数": 4,
+          "加权支持度": 4.0,
+          "代表性配方ID列表": [
+            "rec_0140",
+            "rec_0538",
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "Quartz tube",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0421",
+            "rec_0441",
+            "rec_0673"
+          ]
+        },
+        {
+          "取值": "quartz tube",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0447",
+            "rec_0468",
+            "rec_0765"
+          ]
+        },
+        {
+          "取值": "Alumina (Al2O3) crucible",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0017",
+            "rec_0105",
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "Not specified",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0715",
+            "rec_0563"
+          ]
+        },
+        {
+          "取值": "alumina-base-ceramic crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0001",
+            "rec_0631"
+          ]
+        },
+        {
+          "取值": "tungsten crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0034",
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Ceramic crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0167",
+            "rec_0233"
+          ]
+        },
+        {
+          "取值": "ceramic crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0208",
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "alumina crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0829",
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "platinum crucible",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0026",
+            "rec_0028"
+          ]
+        },
+        {
+          "取值": "Quartz tubes",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0263"
+          ]
+        },
+        {
+          "取值": "Silica capsules",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0406"
+          ]
+        },
+        {
+          "取值": "quartz tube coated with a carbon layer",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "Quartz ampoules",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0794"
+          ]
+        },
+        {
+          "取值": "Sintered BN crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0003"
+          ]
+        },
+        {
+          "取值": "Molybdenum capsule (Gen III)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "boron nitride (BN) crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0011"
+          ]
+        },
+        {
+          "取值": "Yttrium oxide crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "yttrium oxide crucible inside a stainless-steel tube",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "yttrium oxide crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "yttrium oxide (yttria) crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0424"
+          ]
+        },
+        {
+          "取值": "crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "Yttria crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "BN crucible inside a stainless steel tube",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0860"
+          ]
+        },
+        {
+          "取值": "Ta crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0862"
+          ]
+        },
+        {
+          "取值": "Molybdenum alloy TZM capsule",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "Boron nitride (BN) crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0253"
+          ]
+        },
+        {
+          "取值": "Molybdenum crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        },
+        {
+          "取值": "Platinum crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0025"
+          ]
+        }
+      ],
+      "推荐默认取值": "Alumina crucible"
+    },
+    "是否存在次高温预反应段": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "否",
+          "样本数": 47,
+          "加权支持度": 47.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0421",
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "是",
+          "样本数": 5,
+          "加权支持度": 5.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0618",
+            "rec_0025"
+          ]
+        },
+        {
+          "取值": "不确定",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0563"
+          ]
+        }
+      ],
+      "推荐默认取值": "否"
+    },
+    "最高温段保温温度_摄氏": {
+      "参数类型": "数值",
+      "单位": "摄氏度",
+      "文献统计": {
+        "样本数": 47,
+        "最小值": 749.85,
+        "最大值": 1000.0,
+        "P10": 806.0,
+        "P90": 899.85,
+        "平均值": 862.67,
+        "标准差": 44.28
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 806.0,
+        "上限": 899.85
+      },
+      "推荐默认值": 870.0,
+      "代表性配方ID列表": [
+        "rec_0001",
+        "rec_0017",
+        "rec_0091"
+      ]
+    },
+    "次高温段温度_摄氏": {
+      "参数类型": "数值",
+      "单位": "摄氏度",
+      "文献统计": {
+        "样本数": 5,
+        "最小值": 400.0,
+        "最大值": 850.0,
+        "P10": 480.0,
+        "P90": 773.54,
+        "平均值": 621.77,
+        "标准差": 143.94
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 480.0,
+        "上限": 773.54
+      },
+      "推荐默认值": 600.0,
+      "代表性配方ID列表": [
+        "rec_0406",
+        "rec_0025"
+      ]
+    },
+    "原料摩尔比_标准化": {
+      "参数类型": "数值",
+      "单位": "mol_ratio",
+      "文献统计": {
+        "样本数": 44,
+        "最小值": 0.12,
+        "最大值": 50.0,
+        "P10": 1.88,
+        "P90": 50.0,
+        "平均值": 22.5,
+        "标准差": 18.42
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 1.88,
+        "上限": 50.0
+      },
+      "推荐默认值": 33.33,
+      "代表性配方ID列表": [
+        "rec_0010",
+        "rec_0860",
+        "rec_0007"
+      ]
+    },
+    "助熔剂家族标签": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Na_flux",
+          "样本数": 36,
+          "加权支持度": 36.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0001",
+            "rec_0003"
+          ]
+        },
+        {
+          "取值": "self_flux",
+          "样本数": 5,
+          "加权支持度": 5.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0421",
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "alkali_halide",
+          "样本数": 5,
+          "加权支持度": 5.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0468",
+            "rec_0715"
+          ]
+        },
+        {
+          "取值": "Pb_flux",
+          "样本数": 4,
+          "加权支持度": 4.0,
+          "代表性配方ID列表": [
+            "rec_0673",
+            "rec_0765",
+            "rec_0026"
+          ]
+        },
+        {
+          "取值": "Li_flux",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0034",
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Bi_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "alkaline_earth_nitride_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0034"
+          ]
+        },
+        {
+          "取值": "V2O5_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0016"
+          ]
+        },
+        {
+          "取值": "SrCO3_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0016"
+          ]
+        },
+        {
+          "取值": "Sr_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0025"
+          ]
+        },
+        {
+          "取值": "B_flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0028"
+          ]
+        }
+      ],
+      "推荐默认取值": "Na_flux"
+    },
+    "升温到最高温时间_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 17,
+        "最小值": 1.0,
+        "最大值": 10.0,
+        "P10": 1.0,
+        "P90": 7.96,
+        "平均值": 3.41,
+        "标准差": 3.05
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 1.0,
+        "上限": 7.96
+      },
+      "推荐默认值": 1.0,
+      "代表性配方ID列表": [
+        "rec_0001",
+        "rec_0017",
+        "rec_0068"
+      ]
+    },
+    "原料摩尔比_原文": {
+      "参数类型": "数值",
+      "单位": "mol_ratio",
+      "文献统计": {
+        "样本数": 47,
+        "最小值": 0.22,
+        "最大值": 99.95,
+        "P10": 0.79,
+        "P90": 50.0,
+        "平均值": 20.8,
+        "标准差": 20.75
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 0.79,
+        "上限": 50.0
+      },
+      "推荐默认值": 16.82,
+      "代表性配方ID列表": [
+        "rec_0576",
+        "rec_0025",
+        "rec_0860"
+      ]
+    },
+    "助熔剂_对_溶质_摩尔比": {
+      "参数类型": "数值",
+      "单位": "mol_ratio",
+      "文献统计": {
+        "样本数": 32,
+        "最小值": 1.0,
+        "最大值": 18.2,
+        "P10": 2.33,
+        "P90": 4.0,
+        "平均值": 3.5,
+        "标准差": 3.06
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 2.33,
+        "上限": 4.0
+      },
+      "推荐默认值": 2.7,
+      "代表性配方ID列表": [
+        "rec_0001",
+        "rec_0004",
+        "rec_0017"
+      ]
+    },
+    "生长方法": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Na flux method",
+          "样本数": 11,
+          "加权支持度": 11.0,
+          "代表性配方ID列表": [
+            "rec_0003",
+            "rec_0011",
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "Flux",
+          "样本数": 9,
+          "加权支持度": 9.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0715",
+            "rec_0563"
+          ]
+        },
+        {
+          "取值": "Na-flux method",
+          "样本数": 4,
+          "加权支持度": 4.0,
+          "代表性配方ID列表": [
+            "rec_0020",
+            "rec_0105",
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "Self-flux",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0421",
+            "rec_0794"
+          ]
+        },
+        {
+          "取值": "Na-flux growth",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0001",
+            "rec_0017",
+            "rec_0631"
+          ]
+        },
+        {
+          "取值": "Sodium flux method",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0010",
+            "rec_0860",
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "Na-flux",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0538",
+            "rec_0853",
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "Self flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "Self flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0447"
+          ]
+        },
+        {
+          "取值": "Modified flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0468"
+          ]
+        },
+        {
+          "取值": "Bi-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "Pb-flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0673"
+          ]
+        },
+        {
+          "取值": "Pb-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0765"
+          ]
+        },
+        {
+          "取值": "Na flux method (Liquid phase epitaxy)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0004"
+          ]
+        },
+        {
+          "取值": "Carbon-added Na flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0068"
+          ]
+        },
+        {
+          "取值": "Li-Added Na-Flux Method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "Ca–Li-Added Na Flux Method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "Na Flux Method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0233"
+          ]
+        },
+        {
+          "取值": "Li-Added Na-Flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "Flux-film-coated liquid phase epitaxy (FFC-LPE)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "Temperature gradient Na flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0862"
+          ]
+        },
+        {
+          "取值": "Na flux method / Liquid Phase Epitaxy (LPE)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "Li-based flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Liquid phase epitaxy (LPE) in Na-Li-Ca flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        }
+      ],
+      "推荐默认取值": "Na flux method"
+    },
+    "晶体的进一步处理": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Not specified",
+          "样本数": 28,
+          "加权支持度": 28.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0406",
+            "rec_0421"
+          ]
+        },
+        {
+          "取值": "The obtained sample was taken out... and were good enough for further characterizations.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0447"
+          ]
+        },
+        {
+          "取值": "crystals were sliced parallel to the c face... Evaluation of TDD was performed using an etch-decoration technique on the cut surface after treatment with a chemical mechanical polishing (CMP) process.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0001"
+          ]
+        },
+        {
+          "取值": "gradually increased the proportion of water to completely consume the residual sodium. Following recovery, the crystal was characterized without any etching or any other post-run surface preparation.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "Both samples were treated with chemical mechanical polishing (CMP) on the c- and m-faces",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0017"
+          ]
+        },
+        {
+          "取值": "immersed in cold ethanol and water to dissolve the residual flux component",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0068"
+          ]
+        },
+        {
+          "取值": "careful handling and plenty of cold ethanol were needed to avoid an explosion due to the strong reaction between the ethanol and metal-Na",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "the layer grown in the cooling period and the seed substrate were removed by grinding, and then both of the resulting surfaces were treated with CMP.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "polished by a chemical mechanical polishing (CMP) method for detailed evaluation",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "The crystals were sliced... After chemical mechanical polishing (CMP) of the cut surface",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0208"
+          ]
+        },
+        {
+          "取值": "A c-face wafer was sliced from the grown GaN crystal and subjected to chemical-mechanical polishing (CMP).",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0233"
+          ]
+        },
+        {
+          "取值": "The back portions of the seed substrates were removed from those crystals and all samples were chemically-mechanically polished to a thickness of 120 µm.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "To evaluate the dislocation density... crystals were dipped in a 500°C NaOH melt for 15 min.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "Both sides of the crystal were polished to the thickness of 750 mm to remove the HVPE substrate.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0829"
+          ]
+        },
+        {
+          "取值": "cross-sectional cut of the sample pre-treated with chemical mechanical polishing (CMP) was observed",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "treated in 230 1C etchant (H2SO4:H3PO4 = 1:1) for 15min",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "etched in 3:1 mixture of HCl:HNO3 (aqua regia) to remove any residual gallium",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "separated from residual substances by soaking in HCl solution",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "The temperature was then increased to 900°C to enhance sapphire dissolution, and maintained for 48 h... removed and immersed in cold ethanol and water to dissolve the residual solution.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "etched with the use of pyrophosphoric acid... The etching temperature was maintained at 300 1C for 30 min.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "Once the residual flux had completely dissolved, the grown GaN crystals were removed from the crucible.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "Evaluation of TDD was performed using an etch-decoration technique on the cut surface after treatment with a chemical mechanical polishing (CMP) process.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0631"
+          ]
+        },
+        {
+          "取值": "The molten NaOH was selected as the etching solution and the crystal was etched at 420°C for 30 min.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        },
+        {
+          "取值": "The sample was picked up and polished after growth. With the substrate removed by mechanical method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "remaining traces of SrCl flux werewashed off with diluted (5–10%) nitricacid.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0025"
+          ]
+        },
+        {
+          "取值": "The flux was removed from the obtained crystals by washing them with an acetic acid aqueous solution. ... CH3COOH (99.0%; Kishida Chemical Co., Ltd.) was used to remove flux from the crystals obtained.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0028"
+          ]
+        }
+      ],
+      "推荐默认取值": "Not specified"
+    },
+    "降温时间_主降温_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 12,
+        "最小值": 2.0,
+        "最大值": 400.0,
+        "P10": 36.84,
+        "P90": 366.0,
+        "平均值": 130.43,
+        "标准差": 124.15
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 36.84,
+        "上限": 200
+      },
+      "推荐默认值": 90.0,
+      "代表性配方ID列表": [
+        "rec_0441",
+        "rec_0447",
+        "rec_0673"
+      ]
+    },
+    "低温段保温温度_摄氏": {
+      "参数类型": "数值",
+      "单位": "摄氏度",
+      "文献统计": {
+        "样本数": 4,
+        "最小值": 25.0,
+        "最大值": 850.0,
+        "P10": 152.46,
+        "P90": 745.0,
+        "平均值": 456.21,
+        "标准差": 292.82
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 152.46,
+        "上限": 745.0
+      },
+      "推荐默认值": 474.93,
+      "代表性配方ID列表": [
+        "rec_0794",
+        "rec_0765"
+      ]
+    },
+    "降温速率_主降温_℃每小时": {
+      "参数类型": "数值",
+      "单位": "℃每小时",
+      "文献统计": {
+        "样本数": 12,
+        "最小值": 0.1,
+        "最大值": 13.0,
+        "P10": 0.55,
+        "P90": 10.19,
+        "平均值": 3.66,
+        "标准差": 3.88
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 0.55,
+        "上限": 10.19
+      },
+      "推荐默认值": 2.0,
+      "代表性配方ID列表": [
+        "rec_0421",
+        "rec_0441",
+        "rec_0447"
+      ]
+    },
+    "分离方式": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Not specified",
+          "样本数": 15,
+          "加权支持度": 15.0,
+          "代表性配方ID列表": [
+            "rec_0263",
+            "rec_0421",
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "Dissolution",
+          "样本数": 8,
+          "加权支持度": 8.0,
+          "代表性配方ID列表": [
+            "rec_0001",
+            "rec_0068",
+            "rec_0233"
+          ]
+        },
+        {
+          "取值": "Dissolution in ethanol and water",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0004",
+            "rec_0017",
+            "rec_0538"
+          ]
+        },
+        {
+          "取值": "Washing",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0406",
+            "rec_0028"
+          ]
+        },
+        {
+          "取值": "Centrifugation",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0673",
+            "rec_0765"
+          ]
+        },
+        {
+          "取值": "Dissolution in ethanol",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0144",
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "Dissolution (Ethanol)",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0871",
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "Mechanical separation",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0447"
+          ]
+        },
+        {
+          "取值": "centrifuge",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "Mechanical cleavage",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0794"
+          ]
+        },
+        {
+          "取值": "Washing with ethanol",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0003"
+          ]
+        },
+        {
+          "取值": "Chemical dissolution (Soaking)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "soaking in HCl solution",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0034"
+          ]
+        },
+        {
+          "取值": "Chemical dissolution (Ethanol)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "Dissolution in cold ethanol",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "Dissolution/Washing",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0424"
+          ]
+        },
+        {
+          "取值": "dipped in cold ethanol",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "Dipping technique (pulled above melt)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "Reaction with ethanol/kerosene, water, and hot conc. HCl",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0860"
+          ]
+        },
+        {
+          "取值": "Dissolution (Na decomposition)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "Mechanically separated",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0016"
+          ]
+        },
+        {
+          "取值": "Soaking",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Chemical Dissolution",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0253"
+          ]
+        },
+        {
+          "取值": "Selective dissolution",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "Chemical etching",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "Dissolution in acid",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0026"
+          ]
+        }
+      ],
+      "推荐默认取值": "Not specified"
+    },
+    "助熔剂信息": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Bi and Te mixed\nwith a molar ratio of 2:3 ... synthesize the high-quality single crystal of\ntopologicalinsulatorBi Te byusingself-fluxmethod",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0263"
+          ]
+        },
+        {
+          "取值": "excess of sodium chloride as reactant and flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0406"
+          ]
+        },
+        {
+          "取值": "The studied Bi2Se3 crystals are grown by the self-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0421"
+          ]
+        },
+        {
+          "取值": "grown using the conventional self flux method... by melting constituent elements (Sb and Te)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "via the self flux method... Stoichiometric ratio of Sb and Te were accurately weighed",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0447"
+          ]
+        },
+        {
+          "取值": "grown from KI as solvent... according to our experiences, the best ratio of PdS and KI was 1:20.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0468"
+          ]
+        },
+        {
+          "取值": "prepared a PbSe single crystal via Bi-flux method based on a stoichiometric ratio of Pb:Se:Bi = 1:1:x(x = 2.5,3,3.5,4)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "synthesized by a facile Pb-flux method... Pb: Ga: Te = 4 − x: x: 1",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0673"
+          ]
+        },
+        {
+          "取值": "in a CsI flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0715"
+          ]
+        },
+        {
+          "取值": "Single crystalline PbTe samples were prepared by the Pb-flux method... Pb1+xTe (x=1.5, 2.0, 2.5 and 3.0... separated from the molten Pb-flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0765"
+          ]
+        },
+        {
+          "取值": "Single crystal of SnSb2Te4 was grown by using a self-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0794"
+          ]
+        },
+        {
+          "取值": "using alkali halide as solvent... We use sodium chloride as an example.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0563"
+          ]
+        },
+        {
+          "取值": "starting materials of metallic Ga... metallic Na... were added to the crucible... dissolve the residual flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0001"
+          ]
+        },
+        {
+          "取值": "using a Na flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0003"
+          ]
+        },
+        {
+          "取值": "Ga–Na mixed melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0004"
+          ]
+        },
+        {
+          "取值": "The sodium flux method involves precipitation of GaN from a melt containing sodium and gallium",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "Preparation of GaN single crystals using a Na flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0011"
+          ]
+        },
+        {
+          "取值": "metallic Na (purity, 4N)... The thickness of flux, which was controlled by the amount of Ga, Na and C in the crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0017"
+          ]
+        },
+        {
+          "取值": "using lithium and alkaline earth nitrides flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0034"
+          ]
+        },
+        {
+          "取值": "metallic Na (purity: 4N)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0068"
+          ]
+        },
+        {
+          "取值": "GaN crystals were grown in the Ga–Na mixed melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "flux, which indicates metal Na, graphite grains, and metal Li",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0123"
+          ]
+        },
+        {
+          "取值": "The growth of GaN single crystals proceeded with nitrogen dissolution into a Ga–Na melt including the additives",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0140"
+          ]
+        },
+        {
+          "取值": "Na (purity: 4N), and some additives such as Ca... Li...",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "The Na flux method by which GaN crystals could be grown in a Ga-Na mixed solution",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0167"
+          ]
+        },
+        {
+          "取值": "The growth of GaN single crystals proceeded with nitrogen dissolution into the Ga-Na-C melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0208"
+          ]
+        },
+        {
+          "取值": "starting materials of metallic Ga... metallic Na... The Na-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0233"
+          ]
+        },
+        {
+          "取值": "growth of GaN polycrystals using the Al-added Na flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0424"
+          ]
+        },
+        {
+          "取值": "Na-flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0538"
+          ]
+        },
+        {
+          "取值": "Growth of GaN single crystals with high transparency by the Li-Added Na-Flux method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "Using Flux-Film-Coated LPE with Na Flux... The addition of a minor amount of additives of group II elements (Ca and Sr)... The minimum amounts of Ca and Sr additives... were 0.05 and 0.5 mol%, respectively.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "starting materials of metallic Ga... metallic Na... were added to the crucible",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0829"
+          ]
+        },
+        {
+          "取值": "Na-flux growth... graphite grains (purity: >4N) were also added such that 0.5 mol% (from the total solution) of carbon was added. Carbon was added to suppress the unwanted nucleation and improve the growth rate of GaN crystal.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "flux (Na, Na–Li and Na–Ca)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0860"
+          ]
+        },
+        {
+          "取值": "GaN single crystals were grown in Na or Na–Ga melts with different addition of Li3N",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0862"
+          ]
+        },
+        {
+          "取值": "using the Na flux method... Ga–Na mixed melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0871"
+          ]
+        },
+        {
+          "取值": "Na: 0.88 g",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "The sodium flux method is high temperature solution crystal growth from a melt of sodium and gallium",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "mixture of V2O5 and SrCO3 with a ratio of 2:3 is suitable to grow Ni3V2O8 single crystals",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0016"
+          ]
+        },
+        {
+          "取值": "Hexagonal GaN platelet crystals... have been grown by a Li-based flux method.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Growth of GaN Crystals by the Na Flux Method",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0253"
+          ]
+        },
+        {
+          "取值": "Ga:Na:C ratio was 27:73:0.5 mol%",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "changing flux composition (Ga/Na)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0105"
+          ]
+        },
+        {
+          "取值": "dissolving of nitrogen into a Ga–Na–C melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "synthesis of ternary barium zinc and strontium zinc nitrides from a Na flux... addition of lithium, calcium, and barium to the flux mixture... addition of carbon to the flux",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0203"
+          ]
+        },
+        {
+          "取值": "flux composition (Ga/Na)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "The ratio of the carbon content to the total Ga+Na content was fixed at 0.5 mol%.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0631"
+          ]
+        },
+        {
+          "取值": "were put into the crucible and mixed uniformly. This process was carried out in an Ar-filled glovebox.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        },
+        {
+          "取值": "Na-flux method is based on the GaN growth from the Na-Ga melt",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "This method employs a Ga-Na melt for GaN crystal growth",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0868"
+          ]
+        },
+        {
+          "取值": "The use of waterfree SrCl fluxturnsouttobeth ekeyforthesuccessfulgrowthofSrNiWO singlecrystals",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0025"
+          ]
+        },
+        {
+          "取值": "the M2O3–B2O3–(70 PbO–30 PbF2, wt%) solvents are determined",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0026"
+          ]
+        },
+        {
+          "取值": "the flux composition employed was 20B2O3–80PbO (in molar fraction)... mixed with 27 g (0.14 mol) of 20B2O3–80PbO flux.",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0028"
+          ]
+        }
+      ],
+      "推荐默认取值": "Bi and Te mixed\nwith a molar ratio of 2:3 ... synthesize the high-quality single crystal of\ntopologicalinsulatorBi Te byusingself-fluxmethod"
+    },
+    "次高温段保温时间_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 4,
+        "最小值": 1.0,
+        "最大值": 6.0,
+        "P10": 1.3,
+        "P90": 5.4,
+        "平均值": 3.25,
+        "标准差": 1.92
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 1.3,
+        "上限": 5.4
+      },
+      "推荐默认值": 3.0,
+      "代表性配方ID列表": []
+    },
+    "原料": {
+      "参数类型": "类别",
+      "候选取值列表": [
+        {
+          "取值": "Ga, Na",
+          "样本数": 5,
+          "加权支持度": 5.0,
+          "代表性配方ID列表": [
+            "rec_0003",
+            "rec_0871",
+            "rec_0872"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Carbon",
+          "样本数": 3,
+          "加权支持度": 3.0,
+          "代表性配方ID列表": [
+            "rec_0068",
+            "rec_0631",
+            "rec_0848"
+          ]
+        },
+        {
+          "取值": "metallic Ga, metallic Na, granular graphite",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0001",
+            "rec_0414"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Carbon, Nitrogen",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0004",
+            "rec_0538"
+          ]
+        },
+        {
+          "取值": "Ga, Na, C, Li",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0123",
+            "rec_0020"
+          ]
+        },
+        {
+          "取值": "Ga, Na, C",
+          "样本数": 2,
+          "加权支持度": 2.0,
+          "代表性配方ID列表": [
+            "rec_0233",
+            "rec_0829"
+          ]
+        },
+        {
+          "取值": "Bi, Te",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0263"
+          ]
+        },
+        {
+          "取值": "LnOCl, TeO2, NaCl",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0406"
+          ]
+        },
+        {
+          "取值": "Bi, Se",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0421"
+          ]
+        },
+        {
+          "取值": "Sb, Te",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0441"
+          ]
+        },
+        {
+          "取值": "Antimony, Tellurium",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0447"
+          ]
+        },
+        {
+          "取值": "Pd, S",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0468"
+          ]
+        },
+        {
+          "取值": "Pb, Se, Bi",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0618"
+          ]
+        },
+        {
+          "取值": "Pb, Ga, Te",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0673"
+          ]
+        },
+        {
+          "取值": "SrO, Ge, Se",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0715"
+          ]
+        },
+        {
+          "取值": "Pb, Te",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0765"
+          ]
+        },
+        {
+          "取值": "Sn, Sb, Te",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0794"
+          ]
+        },
+        {
+          "取值": "Sn, Se",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0563"
+          ]
+        },
+        {
+          "取值": "Gallium, Sodium, Carbon, N2",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0010"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Nitrogen",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0011"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Graphite",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0017"
+          ]
+        },
+        {
+          "取值": "Ga, Li3N, Ca3N2, or Ba3N2",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0034"
+          ]
+        },
+        {
+          "取值": "metal-Ga, metal-Na, graphite, metal-Ca, metal-Ba",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0091"
+          ]
+        },
+        {
+          "取值": "Ga, Na, C, Ca, Li",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0140"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Ca, Li, C",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0144"
+          ]
+        },
+        {
+          "取值": "metallic Ga, metallic Na, graphite grains, Ca, Li",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0167"
+          ]
+        },
+        {
+          "取值": "Ga, Na, carbon",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0208"
+          ]
+        },
+        {
+          "取值": "Ga, Na, C, Al",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0424"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Li, Graphite",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0576"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Ca, Sr",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0600"
+          ]
+        },
+        {
+          "取值": "Ga, Na, C (graphite)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0853"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Li or Ca, Nitrogen",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0860"
+          ]
+        },
+        {
+          "取值": "GaN, Na, Ga, NaN3, Li3N",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0862"
+          ]
+        },
+        {
+          "取值": "Sodium (Na), Gallium (Ga), Carbon (C), Nitrogen (N2)",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0007"
+          ]
+        },
+        {
+          "取值": "NiCO3·2H2O, V2O5, SrCO3",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0016"
+          ]
+        },
+        {
+          "取值": "Ga, Li3N",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0019"
+          ]
+        },
+        {
+          "取值": "Metallic Ga, Metallic Na, Graphite",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0105"
+          ]
+        },
+        {
+          "取值": "metallic Ga, Na, C",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0183"
+          ]
+        },
+        {
+          "取值": "Ga, Na, N2, C",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0203"
+          ]
+        },
+        {
+          "取值": "Ga, Na, Li, Ca, C",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0823"
+          ]
+        },
+        {
+          "取值": "Sr2NiWO6, SrCl2",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0025"
+          ]
+        },
+        {
+          "取值": "Fe2O3, B2O3, PbO, PbF2",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0026"
+          ]
+        },
+        {
+          "取值": "Na2CO3, Ga2O3, PbO, B2O3",
+          "样本数": 1,
+          "加权支持度": 1.0,
+          "代表性配方ID列表": [
+            "rec_0028"
+          ]
+        }
+      ],
+      "推荐默认取值": "Ga, Na"
+    },
+    "分离温度_摄氏": {
+      "参数类型": "数值",
+      "单位": "摄氏度",
+      "文献统计": {
+        "样本数": 7,
+        "最小值": 25.0,
+        "最大值": 870.0,
+        "P10": 25.0,
+        "P90": 617.91,
+        "平均值": 327.79,
+        "标准差": 296.1
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 25.0,
+        "上限": 617.91
+      },
+      "推荐默认值": 449.85,
+      "代表性配方ID列表": [
+        "rec_0618",
+        "rec_0673",
+        "rec_0765"
+      ]
+    },
+    "低温段保温时间_h": {
+      "参数类型": "数值",
+      "单位": "小时",
+      "文献统计": {
+        "样本数": 2,
+        "最小值": 78.0,
+        "最大值": 150.0,
+        "P10": 85.2,
+        "P90": 142.8,
+        "平均值": 114.0,
+        "标准差": 36.0
+      },
+      "实验室约束裁剪后窗口": {
+        "下限": 85.2,
+        "上限": 142.8
+      },
+      "推荐默认值": 114.0,
+      "代表性配方ID列表": []
+    }
+  }
+}

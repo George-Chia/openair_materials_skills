@@ -1,0 +1,2490 @@
+{
+  "目标材料": {
+    "化学式": "Ag2PSe3",
+    "结构原型": null,
+    "是否二维": false,
+    "是否半导体": true
+  },
+  "检索参数": {
+    "检索过滤条件": {
+      "只看助熔剂法": true,
+      "只看二维材料": false,
+      "只看半导体": true
+    },
+    "相似度设置": {
+      "结构原型_权重": 0.4,
+      "是否二维_权重": 0.1,
+      "是否半导体_权重": 0.1,
+      "材料族系_权重": 0.4
+    },
+    "返回设置": {
+      "最多返回材料数_top_k": 30
+    }
+  },
+  "相似材料列表": [
+    {
+      "材料ID": "mat_254",
+      "化学式": "Bi2Te3",
+      "结构原型": "Hexagonal system",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0263",
+          "来源文献ID": "10.1007/s40534-014-0037-z",
+          "实验目的": "合成高质量单晶材料以研究拓扑绝缘体的性质",
+          "工艺配方": {
+            "生长方法": "Self-flux",
+            "原料": "Bi, Te",
+            "助熔剂信息": "Bi and Te mixed\nwith a molar ratio of 2:3 ... synthesize the high-quality single crystal of\ntopologicalinsulatorBi Te byusingself-fluxmethod",
+            "容器": "Quartz tubes",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "Bi and Te mixed\nwith a molar ratio of 2:3",
+            "原料摩尔比_标准化": "Bi:Te = 2:3",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "self_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 810.0,
+            "最高温段保温时间_h": 5.0,
+            "降温速率_主降温_℃每小时": 4.4,
+            "降温时间_主降温_h": 56.82,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "快冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "obvious layered structure",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_397",
+      "化学式": "Na2LnCl3[TeO3]4 (Ln = Sm, Eu, Gd, Tb, Dy, Ho)",
+      "结构原型": "Na2YCl3[TeO3]4-type",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0406",
+          "来源文献ID": "10.1002/zaac.201700227",
+          "实验目的": "合成、结构解析及发光性能研究",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "LnOCl, TeO2, NaCl",
+            "助熔剂信息": "excess of sodium chloride as reactant and flux",
+            "容器": "Silica capsules",
+            "籽晶": "No",
+            "原料摩尔比_原文": "The mixtures of LnOCl (0.1 mmol), TeO2 (0.1 mmol), and NaCl (0.7–1 mmol) were thoroughly mixed",
+            "原料摩尔比_标准化": "LnOCl:TeO2:NaCl = 1:1:7",
+            "助熔剂_对_溶质_摩尔比": 3.5,
+            "助熔剂家族标签": [
+              "Na_flux",
+              "alkali_halide"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "是",
+            "升温到次高温时间_h": 20.0,
+            "次高温段温度_摄氏": 600.0,
+            "次高温段保温时间_h": 6.0,
+            "升温到最高温时间_h": 8.33,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 120.0,
+            "降温速率_主降温_℃每小时": 3.0,
+            "降温时间_主降温_h": 66.67,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Washing",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "thin, irregular shaped platelets",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_411",
+      "化学式": "Bi2Se3",
+      "结构原型": "rhombohedral crystal structure with a space group of R3m (D5)",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0421",
+          "来源文献ID": "10.1007/s10948-017-3999-3",
+          "实验目的": "块体Bi2Se3单晶的生长与表征",
+          "工艺配方": {
+            "生长方法": "Self-flux",
+            "原料": "Bi, Se",
+            "助熔剂信息": "The studied Bi2Se3 crystals are grown by the self-flux method",
+            "容器": "Quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "accurately weighed according to the stoichiometric ratio of 2:3",
+            "原料摩尔比_标准化": "Bi:Se = 2:3",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "self_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 7.708,
+            "最高温段保温温度_摄氏": 950.0,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": 2.0,
+            "降温时间_主降温_h": 150.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "layered structure",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_429",
+      "化学式": "Sb2Te3",
+      "结构原型": "Rhombohedral structure (R3m space group)",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0441",
+          "来源文献ID": "10.1088/2053-1591/aabc33",
+          "实验目的": "用于包括X射线衍射、拉曼光谱、SEM、EDAX及磁场下电学测量等多种物理性质分析，以研究拓扑绝缘体行为",
+          "工艺配方": {
+            "生长方法": "Self flux method",
+            "原料": "Sb, Te",
+            "助熔剂信息": "grown using the conventional self flux method... by melting constituent elements (Sb and Te)",
+            "容器": "Quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "The stoichiometric amounts of the constituent elements were accurately weighed... EDAX analysis showed uniform chemical composition and confirmed the 2:3 ratio of Sb and Te atoms",
+            "原料摩尔比_标准化": "Sb:Te = 2:3",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "self_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 6.875,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 12.0,
+            "降温速率_主降温_℃每小时": 2.0,
+            "降温时间_主降温_h": 100.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Layered slab like structure aligned in c-direction",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_435",
+      "化学式": "Sb2Te3",
+      "结构原型": "Rhombohedral",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0447",
+          "来源文献ID": "10.1063/1.5032799",
+          "实验目的": "块体Sb2Te3单晶的生长与表征",
+          "工艺配方": {
+            "生长方法": "Self flux",
+            "原料": "Antimony, Tellurium",
+            "助熔剂信息": "via the self flux method... Stoichiometric ratio of Sb and Te were accurately weighed",
+            "容器": "quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "Bulk Sb2Te3 single crystal was grown using stoichiometric ratio of high purity elements (Antimony and Tellurium)",
+            "原料摩尔比_标准化": "Sb:Te = 2:3",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "self_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 12.0,
+            "降温速率_主降温_℃每小时": 2.0,
+            "降温时间_主降温_h": 100.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Mechanical separation",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The obtained sample was taken out... and were good enough for further characterizations."
+          },
+          "晶体信息": {
+            "晶体形态结构": "shiny (bright colour); layered structure",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_456",
+      "化学式": "PdS",
+      "结构原型": "tetragonal space group P42/m",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0468",
+          "来源文献ID": "10.1016/j.jcrysgro.2018.02.026",
+          "实验目的": "生长PdS单晶并研究其本征输运行为以揭示可能存在的拓扑特征",
+          "工艺配方": {
+            "生长方法": "Modified flux method",
+            "原料": "Pd, S",
+            "助熔剂信息": "grown from KI as solvent... according to our experiences, the best ratio of PdS and KI was 1:20.",
+            "容器": "quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "using elemental Pd... and S... (1:1.01)",
+            "原料摩尔比_标准化": "Pd:S = 1:1.01",
+            "助熔剂_对_溶质_摩尔比": 20.0,
+            "助熔剂家族标签": [
+              "alkali_halide"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 849.9,
+            "最高温段保温时间_h": 240.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "stick-like shape, brown",
+            "最大尺寸_mm": "",
+            "形貌标签": "needle_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_602",
+      "化学式": "PbSe",
+      "结构原型": "NaCl structure",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0618",
+          "来源文献ID": "10.1007/s10854-021-06886-3",
+          "实验目的": "进一步改善PbSe的电传输特性并优化其热电性能",
+          "工艺配方": {
+            "生长方法": "Bi-flux method",
+            "原料": "Pb, Se, Bi",
+            "助熔剂信息": "prepared a PbSe single crystal via Bi-flux method based on a stoichiometric ratio of Pb:Se:Bi = 1:1:x(x = 2.5,3,3.5,4)",
+            "容器": "quartz tube coated with a carbon layer",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "weighed in accordance with atomic ratios Pb:Se:Bi = 1:1: x (x = 2.5, 3, 3.5, 4)",
+            "原料摩尔比_标准化": "Pb:Se:Bi = 1:1:2.5-4",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Bi_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "是",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": 658.85,
+            "次高温段保温时间_h": 4.0,
+            "升温到最高温时间_h": 4.0,
+            "最高温段保温温度_摄氏": 1099.85,
+            "最高温段保温时间_h": 22.0,
+            "降温速率_主降温_℃每小时": 10.83,
+            "降温时间_主降温_h": 60.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "centrifuge",
+            "分离温度_摄氏": 449.85,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "no cracks or micropores; dense and complete",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_665",
+      "化学式": "Ga-doped PbTe",
+      "结构原型": "Fm3m space group",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0673",
+          "来源文献ID": "10.1016/j.jallcom.2022.165953",
+          "实验目的": "研究Ga掺杂对PbTe单晶电输运性能的影响",
+          "工艺配方": {
+            "生长方法": "Pb-flux",
+            "原料": "Pb, Ga, Te",
+            "助熔剂信息": "synthesized by a facile Pb-flux method... Pb: Ga: Te = 4 − x: x: 1",
+            "容器": "Quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "weighed on the atomic ratios of Pb: Ga: Te = 4 − x: x: 1 (x = 0, 0.01, 0.015, 0.02, 0.025, and 0.03)",
+            "原料摩尔比_标准化": "Pb:Ga:Te = (4-x):x:1",
+            "助熔剂_对_溶质_摩尔比": 4.0,
+            "助熔剂家族标签": [
+              "Pb_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 3.0,
+            "最高温段保温温度_摄氏": 899.85,
+            "最高温段保温时间_h": 12.0,
+            "降温速率_主降温_℃每小时": 3.125,
+            "降温时间_主降温_h": 80.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "快冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Centrifugation",
+            "分离温度_摄氏": 449.85,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Typical single crystal structure",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_707",
+      "化学式": "SrGeOSe2",
+      "结构原型": "orthorhombic system [space group P212121 (No.19)]",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0715",
+          "来源文献ID": "10.1016/j.mtphys.2023.101127",
+          "实验目的": "获得用于红外非线性光学应用的高质量单晶",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "SrO, Ge, Se",
+            "助熔剂信息": "in a CsI flux",
+            "容器": "Not specified",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "according to the elemental ratio of SrO: Ge: Se = 1: 1: 2",
+            "原料摩尔比_标准化": "SrO:Ge:Se = 1:1:2",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "alkali_halide"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 749.85,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Needle-like transparent crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "needle_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_754",
+      "化学式": "PbTe",
+      "结构原型": "rock-salt crystal structure",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0765",
+          "来源文献ID": "10.1016/j.jallcom.2018.09.363",
+          "实验目的": "主要研究单晶PbTe热电材料的电学性能",
+          "工艺配方": {
+            "生长方法": "Pb-flux method",
+            "原料": "Pb, Te",
+            "助熔剂信息": "Single crystalline PbTe samples were prepared by the Pb-flux method... Pb1+xTe (x=1.5, 2.0, 2.5 and 3.0... separated from the molten Pb-flux",
+            "容器": "quartz tube",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "weighed according to the stoichiometric ratio of Pb1+xTe (x=1.5, 2.0, 2.5 and 3.0, respectively)",
+            "原料摩尔比_标准化": "Pb:Te = (2.5~4.0):1",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Pb_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 3.0,
+            "最高温段保温温度_摄氏": 899.85,
+            "最高温段保温时间_h": 15.0,
+            "降温速率_主降温_℃每小时": 13.0,
+            "降温时间_主降温_h": 34.62,
+            "低温段保温温度_摄氏": 449.85,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Centrifugation",
+            "分离温度_摄氏": 449.85,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "condensed, lattice striation is holonomic without dislocation and lattice distortion",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_785",
+      "化学式": "SnSb2Te4",
+      "结构原型": "Rhombohedral",
+      "材料标签": [],
+      "相似度": 0.6,
+      "配方列表": [
+        {
+          "配方ID": "rec_0794",
+          "来源文献ID": "10.1016/j.jallcom.2021.162553",
+          "实验目的": "用于结构和弱反局域化分析以确认拓扑特性",
+          "工艺配方": {
+            "生长方法": "Self-flux",
+            "原料": "Sn, Sb, Te",
+            "助熔剂信息": "Single crystal of SnSb2Te4 was grown by using a self-flux method",
+            "容器": "Quartz ampoules",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "High quality (> 4N) powders of Sn, Sb, and Te were taken in stoichiometric amounts.",
+            "原料摩尔比_标准化": "Sn:Sb:Te = 1:2:4",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "self_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 890.0,
+            "最高温段保温时间_h": 4.0,
+            "降温速率_主降温_℃每小时": 1.0,
+            "降温时间_主降温_h": 390.0,
+            "低温段保温温度_摄氏": 500.0,
+            "低温段保温时间_h": 150.0,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Mechanical cleavage",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Layered type morphology, cleavable",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_550",
+      "化学式": "SnSe",
+      "结构原型": "Pnma space group",
+      "材料标签": [],
+      "相似度": 0.55,
+      "配方列表": [
+        {
+          "配方ID": "rec_0563",
+          "来源文献ID": "10.1063/1.5143101",
+          "实验目的": "阐明SnSe体系的基础物理并提高热电性能",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Sn, Se",
+            "助熔剂信息": "using alkali halide as solvent... We use sodium chloride as an example.",
+            "容器": "Not specified",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "The details of crystal growth and characterizations can be found in the supplementary material.",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "alkali_halide"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "不确定",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": null,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "naturally flake",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_001",
+      "化学式": "GaN",
+      "结构原型": "Not specified",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0001",
+          "来源文献ID": "10.1016/j.jcrysgro.2015.07.001",
+          "实验目的": "揭示生长过程中位错密度显著降低的机制",
+          "工艺配方": {
+            "生长方法": "Na-flux growth",
+            "原料": "metallic Ga, metallic Na, granular graphite",
+            "助熔剂信息": "starting materials of metallic Ga... metallic Na... were added to the crucible... dissolve the residual flux",
+            "容器": "alumina-base-ceramic crucible",
+            "籽晶": "Point-seed-GaN (PS-GaN)",
+            "原料摩尔比_原文": "The starting Ga:Na:C composition ratio was 27:73:0.5.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "crystals were sliced parallel to the c face... Evaluation of TDD was performed using an etch-decoration technique on the cut surface after treatment with a chemical mechanical polishing (CMP) process."
+          },
+          "晶体信息": {
+            "晶体形态结构": "pyramidal-shaped and well-faceted bulk GaN crystals... black in color",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0003",
+          "来源文献ID": "10.1016/S0022-0248(03)00900-X",
+          "实验目的": "研究使用纯氮气和氮气与氨气混合气体进行GaN异质形核所需的临界压力，并尝试在较低压力下进行籽晶生长",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na",
+            "助熔剂信息": "using a Na flux",
+            "容器": "Sintered BN crucible",
+            "籽晶": "GaN crystals (0.67 mm, 1.5 mm, 0.7 mm used in various runs)",
+            "原料摩尔比_原文": "The adopted molar ratio of Na to the whole solution system (Na/(Na+Ga)) is 0.79",
+            "原料摩尔比_标准化": "Ga:Na = 21:79",
+            "助熔剂_对_溶质_摩尔比": 3.76,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 800.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Washing with ethanol",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Single crystals (nucleation and low pressure seed growth), Polycrystalline (high pressure seed growth)",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0004",
+          "来源文献ID": "10.1016/j.jcrysgro.2008.06.008",
+          "实验目的": "抑制多晶的不利生成并提高2英寸GaN单晶液相外延的生长速率",
+          "工艺配方": {
+            "生长方法": "Na flux method (Liquid phase epitaxy)",
+            "原料": "Ga, Na, Carbon, Nitrogen",
+            "助熔剂信息": "Ga–Na mixed melt",
+            "容器": "Alumina crucible",
+            "籽晶": "2in GaN thin film grown on a sapphire substrate by MOCVD",
+            "原料摩尔比_原文": "In this experiment, 0.5at% of carbon was added against a flux (metal-Ga, 45g; Na, 40g).",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 890.0,
+            "最高温段保温时间_h": 192.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in ethanol and water",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "m-face widely developed",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0010",
+          "来源文献ID": "10.1016/j.jcrysgro.2016.08.018",
+          "实验目的": "报道使用新型无坩埚生长系统的块体GaN晶体生长结果并原位研究生长过程",
+          "工艺配方": {
+            "生长方法": "Sodium flux method",
+            "原料": "Gallium, Sodium, Carbon, N2",
+            "助熔剂信息": "The sodium flux method involves precipitation of GaN from a melt containing sodium and gallium",
+            "容器": "Molybdenum capsule (Gen III)",
+            "籽晶": "HVPE-grown bulk GaN boule",
+            "原料摩尔比_原文": "Melt composition (mol%) Ga:19, Na:80.5, C 0.5",
+            "原料摩尔比_标准化": "Ga:Na:C = 19:80.5:0.5",
+            "助熔剂_对_溶质_摩尔比": 4.24,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 6.0,
+            "最高温段保温温度_摄氏": 860.0,
+            "最高温段保温时间_h": 134.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": 2.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Chemical dissolution (Soaking)",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "gradually increased the proportion of water to completely consume the residual sodium. Following recovery, the crystal was characterized without any etching or any other post-run surface preparation."
+          },
+          "晶体信息": {
+            "晶体形态结构": "skeletal or hopper growth of outer {101-1} edges initially, followed by fill-in growth on the interior",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0011",
+          "来源文献ID": "10.1016/j.jcrysgro.2022.126868",
+          "实验目的": "进行全局模拟以研究生长过程中坩埚位置对传热和传质的影响",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na, Nitrogen",
+            "助熔剂信息": "Preparation of GaN single crystals using a Na flux",
+            "容器": "boron nitride (BN) crucible",
+            "籽晶": "GaN seed",
+            "原料摩尔比_原文": "Not specified",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Not specified",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0017",
+          "来源文献ID": "10.1016/j.jcrysgro.2016.11.128",
+          "实验目的": "通过减小助熔剂厚度促进点籽晶上GaN晶体的侧向生长，以实现低位错密度的合并生长",
+          "工艺配方": {
+            "生长方法": "Na-flux growth",
+            "原料": "Ga, Na, Graphite",
+            "助熔剂信息": "metallic Na (purity, 4N)... The thickness of flux, which was controlled by the amount of Ga, Na and C in the crucible",
+            "容器": "Alumina (Al2O3) crucible",
+            "籽晶": "point-seed-GaN (PS-GaN)",
+            "原料摩尔比_原文": "The starting Ga:Na:C composition ratio was 27:73:0.5.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 120.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in ethanol and water",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Both samples were treated with chemical mechanical polishing (CMP) on the c- and m-faces"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Platelet shape (Sample A)",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0034",
+          "来源文献ID": "10.1002/pssa.201026453",
+          "实验目的": "在温和条件下生长大尺寸GaN单晶，用作GaN基器件制造的衬底",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Ga, Li3N, Ca3N2, or Ba3N2",
+            "助熔剂信息": "using lithium and alkaline earth nitrides flux method",
+            "容器": "tungsten crucible",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "Starting materials in predetermined molar ratios were put into a tungsten crucible",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Li_flux",
+              "alkaline_earth_nitride_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 825.0,
+            "最高温段保温时间_h": 102.0,
+            "降温速率_主降温_℃每小时": 0.104,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "soaking in HCl solution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "plate-like and enclosed by {0001} and {1010} (Li3N flux); hexagonal prism (Ca3N2 flux); pyramidal (Ba3N2 flux)",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0068",
+          "来源文献ID": "10.1143/APEX.3.075501",
+          "实验目的": "通过在Ga-Na熔体中添加碳，实现GaN单晶的快速籽晶生长，并防止坩埚上形成多晶",
+          "工艺配方": {
+            "生长方法": "Carbon-added Na flux method",
+            "原料": "Ga, Na, Carbon",
+            "助熔剂信息": "metallic Na (purity: 4N)",
+            "容器": "Alumina crucible",
+            "籽晶": "Pyramidal and black GaN single crystals",
+            "原料摩尔比_原文": "The ratio of carbon content to the total Ga/Na amount was varied in the range of 0 to 10 mol%. Starting compositions of the Ga:Na were 18:82, 27:73, and 40:60.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 860.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "immersed in cold ethanol and water to dissolve the residual flux component"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Pyramidal shape",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0091",
+          "来源文献ID": "10.1117/12.875824",
+          "实验目的": "研究Ca或Ba添加剂对Na flux法生长GaN晶体的生长习性、杂质浓度和结晶度的影响",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "metal-Ga, metal-Na, graphite, metal-Ca, metal-Ba",
+            "助熔剂信息": "GaN crystals were grown in the Ga–Na mixed melt",
+            "容器": "Yttrium oxide crucible",
+            "籽晶": "Pyramidal and black GaN single crystals",
+            "原料摩尔比_原文": "The ratio of carbon content to whole materials was a constant 0.5 mol %. The ratio of Ca content to whole materials varied in the range of 0 to 0.1 mol %, and then the starting composition of Ga : Na was 27 : 73. By contrast, the ratio of Ba content to whole materials varied in the range of 0 to 1 mol %, and the starting composition of the Ga : Na was 16 : 84.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 120.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Chemical dissolution (Ethanol)",
+            "分离温度_摄氏": 25.0,
+            "晶体的进一步处理": "careful handling and plenty of cold ethanol were needed to avoid an explosion due to the strong reaction between the ethanol and metal-Na"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Prism shaped",
+            "最大尺寸_mm": "",
+            "形貌标签": "prism",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0123",
+          "来源文献ID": "10.1143/JJAP.51.121002",
+          "实验目的": "通过在助熔剂中添加Li来降低GaN生长的氮气阈值压力，从而在900°C下生长GaN晶体",
+          "工艺配方": {
+            "生长方法": "Li-Added Na-Flux Method",
+            "原料": "Ga, Na, C, Li",
+            "助熔剂信息": "flux, which indicates metal Na, graphite grains, and metal Li",
+            "容器": "yttrium oxide crucible inside a stainless-steel tube",
+            "籽晶": "Free-standing c-plane GaN crystals",
+            "原料摩尔比_原文": "The starting composition of Ga:flux, which indicates metal Na, graphite grains, and metal Li, was fixed at 27:73. The ratio of carbon content to the total Ga/Na amount was fixed at 0.5 mol%. The amount of Li added to the flux was varied from 0 to 0.3 mol%.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 900.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in cold ethanol",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "the layer grown in the cooling period and the seed substrate were removed by grinding, and then both of the resulting surfaces were treated with CMP."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Not specified",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": null
+          }
+        },
+        {
+          "配方ID": "rec_0140",
+          "来源文献ID": "10.1143/JJAP.51.035501",
+          "实验目的": "利用Na助熔剂法生长a面GaN晶体，并研究衬底表面处理对生长GaN晶体结晶度的影响",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na, C, Ca, Li",
+            "助熔剂信息": "The growth of GaN single crystals proceeded with nitrogen dissolution into a Ga–Na melt including the additives",
+            "容器": "Crucible",
+            "籽晶": "a-plane GaN substrates",
+            "原料摩尔比_原文": "The amounts of C, Ca, and Li were 0.5, 0.05, and 0.1 mol%, respectively.",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 890.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "m-face appears on the entire surface",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0144",
+          "来源文献ID": "10.1143/APEX.5.025503",
+          "实验目的": "控制生长习性并进一步提高GaN晶体的透明度",
+          "工艺配方": {
+            "生长方法": "Ca–Li-Added Na Flux Method",
+            "原料": "Ga, Na, Ca, Li, C",
+            "助熔剂信息": "Na (purity: 4N), and some additives such as Ca... Li...",
+            "容器": "yttrium oxide crucible",
+            "籽晶": "Pyramidal and black GaN single crystals",
+            "原料摩尔比_原文": "The amounts of Ca, Li, and C were 0.05, 0.13 or 0.27, and 0.5 mol %, respectively.",
+            "原料摩尔比_标准化": null,
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in ethanol",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "polished by a chemical mechanical polishing (CMP) method for detailed evaluation"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Prismatic shape",
+            "最大尺寸_mm": "",
+            "形貌标签": "prismatic",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0167",
+          "来源文献ID": "10.4028/www.scientific.net/MSF.717-720.1291",
+          "实验目的": "通过改变助熔剂成分(Ga/Na)并引入少量添加剂(Ca和Li)来控制生长习性",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "metallic Ga, metallic Na, graphite grains, Ca, Li",
+            "助熔剂信息": "The Na flux method by which GaN crystals could be grown in a Ga-Na mixed solution",
+            "容器": "Ceramic crucible",
+            "籽晶": "Pyramidal and black GaN single crystals",
+            "原料摩尔比_原文": "The starting compositions of Ga:Na were 18:82, 27:73, and 40:60.",
+            "原料摩尔比_标准化": "Ga:Na = 18:82, 27:73, 40:60",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 855.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Prismatic shape (low Ga, Ca/Li added), Pyramidal shape (high Ga)",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0208",
+          "来源文献ID": "10.1002/pssc.201200705",
+          "实验目的": "生长大直径无位错GaN晶体",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na, carbon",
+            "助熔剂信息": "The growth of GaN single crystals proceeded with nitrogen dissolution into the Ga-Na-C melt",
+            "容器": "ceramic crucible",
+            "籽晶": "GaN point seeds",
+            "原料摩尔比_原文": "Not specified",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 200.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The crystals were sliced... After chemical mechanical polishing (CMP) of the cut surface"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Pyramidal-shaped and well-faceted GaN crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0233",
+          "来源文献ID": "10.1117/12.2038281",
+          "实验目的": "利用Na-flux点籽晶技术生长高质量大块GaN晶体",
+          "工艺配方": {
+            "生长方法": "Na Flux Method",
+            "原料": "Ga, Na, C",
+            "助熔剂信息": "starting materials of metallic Ga... metallic Na... The Na-flux method",
+            "容器": "Ceramic crucible",
+            "籽晶": "GaN point seed",
+            "原料摩尔比_原文": "The starting Ga:Na:C composition ratio was 40:60:0.5.",
+            "原料摩尔比_标准化": "Ga:Na:C = 40:60:0.5",
+            "助熔剂_对_溶质_摩尔比": 1.5,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 400.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "A c-face wafer was sliced from the grown GaN crystal and subjected to chemical-mechanical polishing (CMP)."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Well-facetted bulk GaN crystals... The wafer was blackened",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0424",
+          "来源文献ID": "10.1016/j.optmat.2016.09.030",
+          "实验目的": "研究Al添加剂对加速GaN多晶成核及提高纯度的影响，以用作原材料（如溅射靶材）",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na, C, Al",
+            "助熔剂信息": "growth of GaN polycrystals using the Al-added Na flux method",
+            "容器": "yttrium oxide (yttria) crucible",
+            "籽晶": "",
+            "原料摩尔比_原文": "The Ga:Na molar ratio was 27:73, for 2.0-g Ga and 1.8-g Na. C content relative to the total Ga/Na amount was fixed at 0.5 mol% (0.006 g). Al contents relative to the total Ga/Na amount were fixed at 0.05 mol% (0.0015 g), 0.1 mol% (0.003 g) and 0.5 mol% (0.015 g).",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution/Washing",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Polycrystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": false
+          }
+        },
+        {
+          "配方ID": "rec_0538",
+          "来源文献ID": "10.7567/1347-4065/ab112e",
+          "实验目的": "生长高质量GaN晶体",
+          "工艺配方": {
+            "生长方法": "Na-flux",
+            "原料": "Ga, Na, Carbon, Nitrogen",
+            "助熔剂信息": "Na-flux method",
+            "容器": "Crucible",
+            "籽晶": "GaN point seed",
+            "原料摩尔比_原文": "The starting Ga:Na composition ratio was 27:73 mol%",
+            "原料摩尔比_标准化": "Ga:Na = 27:73",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 400.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in ethanol and water",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Well-faceted bulk GaN crystals, composed of {1011} planes",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0576",
+          "来源文献ID": "10.1016/j.jcrysgro.2020.125478",
+          "实验目的": "通过添加Li（有效增加助熔剂中氮的溶解度）来制备低氧浓度的GaN衬底",
+          "工艺配方": {
+            "生长方法": "Li-Added Na-Flux method",
+            "原料": "Ga, Na, Li, Graphite",
+            "助熔剂信息": "Growth of GaN single crystals with high transparency by the Li-Added Na-Flux method",
+            "容器": "crucible",
+            "籽晶": "{1011}-plane GaN",
+            "原料摩尔比_原文": "The starting Ga:Na:C composition ratio was 27:73:0.5 and the amounts of Li added to the flux were 0, 0.1, and 0.3 mol%.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 72.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "dipped in cold ethanol",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The back portions of the seed substrates were removed from those crystals and all samples were chemically-mechanically polished to a thickness of 120 µm."
+          },
+          "晶体信息": {
+            "晶体形态结构": "crystals grown with Li became more transparent compared with those grown by the conventional method",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0600",
+          "来源文献ID": "10.1002/crat.202000042",
+          "实验目的": "利用助熔剂膜覆盖液相外延（FFC-LPE）生长无夹杂GaN晶体，同时显著降低位错密度",
+          "工艺配方": {
+            "生长方法": "Flux-film-coated liquid phase epitaxy (FFC-LPE)",
+            "原料": "Ga, Na, Ca, Sr",
+            "助熔剂信息": "Using Flux-Film-Coated LPE with Na Flux... The addition of a minor amount of additives of group II elements (Ca and Sr)... The minimum amounts of Ca and Sr additives... were 0.05 and 0.5 mol%, respectively.",
+            "容器": "Yttria crucible",
+            "籽晶": "GaN thin films on sapphire",
+            "原料摩尔比_原文": "The amounts of Ga and Na were 2.0 and 1.54 g (Ga:Na = 3:7 mol), respectively.",
+            "原料摩尔比_标准化": "Ga:Na = 3:7",
+            "助熔剂_对_溶质_摩尔比": 2.3333333333333335,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 830.0,
+            "最高温段保温时间_h": 1.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "To evaluate the dislocation density... crystals were dipped in a 500°C NaOH melt for 15 min."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Single molecule step growth mode",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0829",
+          "来源文献ID": "10.1016/j.jcrysgro.2011.12.026",
+          "实验目的": "开发光电器件",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na, C",
+            "助熔剂信息": "starting materials of metallic Ga... metallic Na... were added to the crucible",
+            "容器": "alumina crucible",
+            "籽晶": "3 in diameter GaN crystal grown by HVPE",
+            "原料摩尔比_原文": "The ratio of carbon content to the total Ga/Na amount was around 0.5 mol%. Starting compositions of the Ga:Na was 30:70.",
+            "原料摩尔比_标准化": "Ga:Na:C = 30:70:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.33,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Both sides of the crystal were polished to the thickness of 750 mm to remove the HVPE substrate."
+          },
+          "晶体信息": {
+            "晶体形态结构": "flatness and uniformity... depends on the flow velocity",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0853",
+          "来源文献ID": "10.1016/j.jcrysgro.2023.127292",
+          "实验目的": "Na-flux法中GaN晶体生长的原位监测",
+          "工艺配方": {
+            "生长方法": "Na-flux",
+            "原料": "Ga, Na, C (graphite)",
+            "助熔剂信息": "Na-flux growth... graphite grains (purity: >4N) were also added such that 0.5 mol% (from the total solution) of carbon was added. Carbon was added to suppress the unwanted nucleation and improve the growth rate of GaN crystal.",
+            "容器": "Alumina crucible",
+            "籽晶": "GaN-on-sapphire templates",
+            "原料摩尔比_原文": "The composition ratio of starting materials, Ga and Na was 27:73 mol%. Additionally, graphite grains (purity: >4N) were also added such that 0.5 mol% (from the total solution) of carbon was added.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 51.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Dipping technique (pulled above melt)",
+            "分离温度_摄氏": 870.0,
+            "晶体的进一步处理": "cross-sectional cut of the sample pre-treated with chemical mechanical polishing (CMP) was observed"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Not specified",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": null
+          }
+        },
+        {
+          "配方ID": "rec_0860",
+          "来源文献ID": "10.1016/j.jcrysgro.2005.06.034",
+          "实验目的": "阐明Li或Ca添加到Ga-Na熔体中的作用，并研究生长透明GaN晶体的条件",
+          "工艺配方": {
+            "生长方法": "Sodium flux method",
+            "原料": "Ga, Na, Li or Ca, Nitrogen",
+            "助熔剂信息": "flux (Na, Na–Li and Na–Ca)",
+            "容器": "BN crucible inside a stainless steel tube",
+            "籽晶": "No",
+            "原料摩尔比_原文": "The molar ratio of Ga against flux (Na, Na–Li and Na–Ca) was kept constant (27 mol%)... The ratio of the additives (Li, Ca) against Na in the Na–Li and Na–Ca flux was 5 mol%.",
+            "原料摩尔比_标准化": "Ga:Na:Li/Ca = 27:69.5:3.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": null,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Reaction with ethanol/kerosene, water, and hot conc. HCl",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Single crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0862",
+          "来源文献ID": "10.1016/j.jcrysgro.2004.03.035",
+          "实验目的": "生长大尺寸GaN单晶以用于同质外延衬底",
+          "工艺配方": {
+            "生长方法": "Temperature gradient Na flux method",
+            "原料": "GaN, Na, Ga, NaN3, Li3N",
+            "助熔剂信息": "GaN single crystals were grown in Na or Na–Ga melts with different addition of Li3N",
+            "容器": "Ta crucible",
+            "籽晶": "Colorless transparent prismatic GaN single crystals",
+            "原料摩尔比_原文": "Table 1 ... Exp 9: GaN 500(mg), Na 2500(mg), Ga 1000(mg), Li3N 158(mg)",
+            "原料摩尔比_标准化": "GaN:Na:Ga:Li3N = 1:18.2:2.4:0.76",
+            "助熔剂_对_溶质_摩尔比": 18.2,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 800,
+            "最高温段保温时间_h": 150,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Platelet single crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0871",
+          "来源文献ID": "10.1016/j.jcrysgro.2009.07.044",
+          "实验目的": "研究GaN单晶液相外延生长不产生多晶的亚稳区，并探究温度和压力对多晶生成比例及LPE增量的影响",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na",
+            "助熔剂信息": "using the Na flux method... Ga–Na mixed melt",
+            "容器": "Alumina crucible",
+            "籽晶": "GaN substrate",
+            "原料摩尔比_原文": "The starting materials, metal-Ga (1.0 g), metal-Na (0.88 g)... were set in an alumina crucible",
+            "原料摩尔比_标准化": "Ga:Na = 1:2.67",
+            "助熔剂_对_溶质_摩尔比": 2.67,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 844.85,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution (Ethanol)",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "LPE crystal with a flat surface could easily be obtained under high-temperature conditions... tendency of the c-face to preferentially develop as growth temperatures increase",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0872",
+          "来源文献ID": "10.1016/j.jcrysgro.2004.07.042",
+          "实验目的": "研究了Na助熔剂中GaN单晶生长速率和位错密度对过饱和度的依赖关系",
+          "工艺配方": {
+            "生长方法": "Na flux method / Liquid Phase Epitaxy (LPE)",
+            "原料": "Ga, Na",
+            "助熔剂信息": "Na: 0.88 g",
+            "容器": "alumina crucible",
+            "籽晶": "18-mm-thick GaN film grown on a sapphire (0001) substrate",
+            "原料摩尔比_原文": "Ga:Na=27:73 (molar ratio)",
+            "原料摩尔比_标准化": "Ga:Na = 27:73",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution (Na decomposition)",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "treated in 230 1C etchant (H2SO4:H3PO4 = 1:1) for 15min"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Region A: giant steps formed by step bunching; Region B: hopper; Region C: relatively flat",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_006",
+      "化学式": "GaN",
+      "结构原型": "wurtzite",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0007",
+          "来源文献ID": "10.1016/j.jcrysgro.2016.07.044",
+          "实验目的": "开发一种新型装置，利用钠助熔剂法进行大块GaN晶体生长，以改善工艺控制并可能降低晶体杂质水平",
+          "工艺配方": {
+            "生长方法": "Sodium flux method",
+            "原料": "Sodium (Na), Gallium (Ga), Carbon (C), Nitrogen (N2)",
+            "助熔剂信息": "The sodium flux method is high temperature solution crystal growth from a melt of sodium and gallium",
+            "容器": "Molybdenum alloy TZM capsule",
+            "籽晶": "c-plane HVPE GaN seed",
+            "原料摩尔比_原文": "Table 1... Melt composition (mol%) Gen III Ga: 20, Na: 79.5, C: 0.5",
+            "原料摩尔比_标准化": "Ga:Na:C = 20:79.5:0.5",
+            "助熔剂_对_溶质_摩尔比": 3.975,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 861.0,
+            "最高温段保温时间_h": 103.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "etched in 3:1 mixture of HCl:HNO3 (aqua regia) to remove any residual gallium"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Tapered growth profile; quite black",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_013",
+      "化学式": "Ni3V2O8",
+      "结构原型": "Kagome-staircase geometry",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0016",
+          "来源文献ID": "10.1016/j.jcrysgro.2006.08.047",
+          "实验目的": "通过自发成核生长高质量透明单晶并研究其磁性行为",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "NiCO3·2H2O, V2O5, SrCO3",
+            "助熔剂信息": "mixture of V2O5 and SrCO3 with a ratio of 2:3 is suitable to grow Ni3V2O8 single crystals",
+            "容器": "Alumina crucible",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "The mixture of raw material Ni3V2O8 and 50mol% V2O5/SrCO3 with a ratio of 2:3... Raw material was prepared... using high purity reagents of NiCO3·2H2O (3N) and V2O5 (4N) in the molar ratio of 3:1.",
+            "原料摩尔比_标准化": "NiCO3·2H2O:V2O5 = 3:1",
+            "助熔剂_对_溶质_摩尔比": 1.0,
+            "助熔剂家族标签": [
+              "V2O5_flux",
+              "SrCO3_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 1000.0,
+            "最高温段保温时间_h": 10.0,
+            "降温速率_主降温_℃每小时": 0.5,
+            "降温时间_主降温_h": 400.0,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "快冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Mechanically separated",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Transparent yellow crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_015",
+      "化学式": "GaN",
+      "结构原型": "Hexagonal wurtzite",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0019",
+          "来源文献ID": "Not specified",
+          "实验目的": "高质量GaN膜同质外延生长的理想衬底",
+          "工艺配方": {
+            "生长方法": "Li-based flux method",
+            "原料": "Ga, Li3N",
+            "助熔剂信息": "Hexagonal GaN platelet crystals... have been grown by a Li-based flux method.",
+            "容器": "tungsten crucible",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "The suitable proportion of raw materials is Ga: Li3N=1:1–4:1.",
+            "原料摩尔比_标准化": "Ga:Li3N = 1:1–4:1",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Li_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 800.0,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Soaking",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "separated from residual substances by soaking in HCl solution"
+          },
+          "晶体信息": {
+            "晶体形态结构": "hexagonal platelet crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0253",
+          "来源文献ID": "10.1007/s11664-014-2996-6",
+          "实验目的": "研究温度梯度对Na flux法生长GaN晶体的影响并提高产率/质量",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "Ga, Na",
+            "助熔剂信息": "Growth of GaN Crystals by the Na Flux Method",
+            "容器": "Boron nitride (BN) crucible",
+            "籽晶": "None",
+            "原料摩尔比_原文": "Ga and Na at a molar ratio of 25:75 were placed in a boron nitride (BN) crucible.",
+            "原料摩尔比_标准化": "Ga:Na = 25:75",
+            "助熔剂_对_溶质_摩尔比": 3.0,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 850.0,
+            "最高温段保温时间_h": 100.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Chemical Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Hexagonal pyramids and hexagonal bi-pyramidal",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_016",
+      "化学式": "GaN",
+      "结构原型": "Hexagonal",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0020",
+          "来源文献ID": "10.1016/j.jcrysgro.2019.125462",
+          "实验目的": "通过Na-flux生长后利用Li选择性溶解蓝宝石制备1.5英寸自支撑GaN衬底",
+          "工艺配方": {
+            "生长方法": "Na-flux method",
+            "原料": "Ga, Na, C, Li",
+            "助熔剂信息": "Ga:Na:C ratio was 27:73:0.5 mol%",
+            "容器": "Crucible",
+            "籽晶": "c-GaN template",
+            "原料摩尔比_原文": "The starting Ga:Na:C ratio was 27:73:0.5 mol%, and the ratio of the Li content to the total Ga+Na+C content was fixed at 12 mol%.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 72.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Selective dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The temperature was then increased to 900°C to enhance sapphire dissolution, and maintained for 48 h... removed and immersed in cold ethanol and water to dissolve the residual solution."
+          },
+          "晶体信息": {
+            "晶体形态结构": "1.5-inch freestanding GaN crystal",
+            "最大尺寸_mm": "38.1",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0105",
+          "来源文献ID": "10.1021/cg2000443",
+          "实验目的": "降低c-GaN LPE层的位错密度并提高其生长速率",
+          "工艺配方": {
+            "生长方法": "Na-flux method",
+            "原料": "Metallic Ga, Metallic Na, Graphite",
+            "助熔剂信息": "changing flux composition (Ga/Na)",
+            "容器": "Alumina (Al2O3) crucible",
+            "籽晶": "c-GaN (0001) films (~10 μm thick) on sapphire (0001)",
+            "原料摩尔比_原文": "The starting compositions of Ga/Na/C were 18:82:0.5, 27:73:0.5, and 40:60:0.5.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 860.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "2D mode: flat (0001) surface; 3D mode: pyramidal structures with inclined facets and (0001) facets",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0183",
+          "来源文献ID": "10.1016/j.jcrysgro.2013.03.005",
+          "实验目的": "研究c面GaN衬底表面处理对外延生长的影响并降低位错密度",
+          "工艺配方": {
+            "生长方法": "Na flux method",
+            "原料": "metallic Ga, Na, C",
+            "助熔剂信息": "dissolving of nitrogen into a Ga–Na–C melt",
+            "容器": "Alumina (Al2O3) crucible",
+            "籽晶": "c-plane GaN freestanding substrates (Ga-face)",
+            "原料摩尔比_原文": "The ratio of C content to the total Ga/Na amount was fixed at 0.5 mol%",
+            "原料摩尔比_标准化": null,
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Chemical etching",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "etched with the use of pyrophosphoric acid... The etching temperature was maintained at 300 1C for 30 min."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Hexagonal etch pits observed",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0203",
+          "来源文献ID": "10.1149/05003.0153ecst",
+          "实验目的": "回顾用于生产大功率电子器件用体GaN单晶的最新技术",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Ga, Na, N2, C",
+            "助熔剂信息": "synthesis of ternary barium zinc and strontium zinc nitrides from a Na flux... addition of lithium, calcium, and barium to the flux mixture... addition of carbon to the flux",
+            "容器": "Alumina crucible",
+            "籽晶": "MOCVD or HVPE grown GaN seed",
+            "原料摩尔比_原文": "Not specified",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": null,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Single crystals (c-plane)",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0414",
+          "来源文献ID": "10.1016/j.optmat.2016.09.017",
+          "实验目的": "研究助熔剂成分与GaN晶体中孔隙形成的关系",
+          "工艺配方": {
+            "生长方法": "Na-flux method",
+            "原料": "metallic Ga, metallic Na, granular graphite",
+            "助熔剂信息": "flux composition (Ga/Na)",
+            "容器": "ceramic crucible",
+            "籽晶": "1-cm2 multipoint-seed-GaN substrates (MPS-GaN sub.)",
+            "原料摩尔比_原文": "crystals grown at various Ga compositions (15 mol%, 27 mol%, and 40 mol%)",
+            "原料摩尔比_标准化": "Ga:Na = 27:73",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in ethanol",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Once the residual flux had completely dissolved, the grown GaN crystals were removed from the crucible."
+          },
+          "晶体信息": {
+            "晶体形态结构": "hexagonal pyramidal grains",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0631",
+          "来源文献ID": "10.1016/j.jcrysgro.2015.07.001",
+          "实验目的": "揭示生长过程中位错密度显著降低的机制",
+          "工艺配方": {
+            "生长方法": "Na-flux growth",
+            "原料": "Ga, Na, Carbon",
+            "助熔剂信息": "The ratio of the carbon content to the total Ga+Na content was fixed at 0.5 mol%.",
+            "容器": "alumina-base-ceramic crucible",
+            "籽晶": "point-seed-GaN (PS-GaN) substrate",
+            "原料摩尔比_原文": "The starting Ga:Na:C composition ratio was 27:73:0.5.",
+            "原料摩尔比_标准化": "Ga:Na:C = 27:73:0.5",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": 1.0,
+            "最高温段保温温度_摄氏": 870.0,
+            "最高温段保温时间_h": 96.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Evaluation of TDD was performed using an etch-decoration technique on the cut surface after treatment with a chemical mechanical polishing (CMP) process."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Pyramidal-shaped and well-faceted bulk GaN crystals; Black in color",
+            "最大尺寸_mm": "",
+            "形貌标签": "pyramidal",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0823",
+          "来源文献ID": "10.1016/j.jcrysgro.2019.05.010",
+          "实验目的": "利用HVPE-GaN籽晶通过Na-Li-Ca助熔剂液相外延法生长高质量（低位错密度）块体GaN单晶",
+          "工艺配方": {
+            "生长方法": "Liquid phase epitaxy (LPE) in Na-Li-Ca flux",
+            "原料": "Ga, Na, Li, Ca, C",
+            "助熔剂信息": "were put into the crucible and mixed uniformly. This process was carried out in an Ar-filled glovebox.",
+            "容器": "Molybdenum crucible",
+            "籽晶": "10×10 mm2 area HVPE-GaN crystal",
+            "原料摩尔比_原文": "molar contents of 22.4 mol.%, 67.1 mol.%, 5.6 mol.%, 3.7 mol.% and 1.3 mol.%, respectively",
+            "原料摩尔比_标准化": "Ga:Na:Li:Ca:C = 22.4:67.1:5.6:3.7:1.3",
+            "助熔剂_对_溶质_摩尔比": 3.41,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 780.0,
+            "最高温段保温时间_h": "150, 300",
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": 25.0,
+            "晶体的进一步处理": "The molten NaOH was selected as the etching solution and the crystal was etched at 420°C for 30 min."
+          },
+          "晶体信息": {
+            "晶体形态结构": "Transparent; Hexagonal plate shape hillocks",
+            "最大尺寸_mm": "",
+            "形貌标签": "plate_like",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0848",
+          "来源文献ID": "10.1016/j.jcrysgro.2020.125702",
+          "实验目的": "研究Na-flux法生长GaN晶体中的暗区和透明区，并分析杂质浓度和光学性质",
+          "工艺配方": {
+            "生长方法": "Na-flux",
+            "原料": "Ga, Na, Carbon",
+            "助熔剂信息": "Na-flux method is based on the GaN growth from the Na-Ga melt",
+            "容器": "Crucible",
+            "籽晶": "c-plane HVPE-GaN substrate",
+            "原料摩尔比_原文": "starting materials, metallic Ga (99.999%), metallic Na (99.9%, Aldrich), and carbon additives were added to the crucible",
+            "原料摩尔比_标准化": "",
+            "助熔剂_对_溶质_摩尔比": null,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 830.0,
+            "最高温段保温时间_h": 15.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution (Ethanol)",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The sample was picked up and polished after growth. With the substrate removed by mechanical method"
+          },
+          "晶体信息": {
+            "晶体形态结构": "(0001)-oriented bulk GaN crystal, two different growth zones: (A) dark zone and (B) transparent zone",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        },
+        {
+          "配方ID": "rec_0868",
+          "来源文献ID": "10.1016/j.jcrysgro.2023.127522",
+          "实验目的": "利用Na-flux法生长低位错、大直径GaN衬底，并通过添加甲烷气体抑制多晶形核",
+          "工艺配方": {
+            "生长方法": "Na-flux method",
+            "原料": "Ga, Na",
+            "助熔剂信息": "This method employs a Ga-Na melt for GaN crystal growth",
+            "容器": "Alumina crucible",
+            "籽晶": "MPS substrates (GaN point seeds on sapphire)",
+            "原料摩尔比_原文": "The raw materials, either Ga and Na (Ga:Na =27:73)",
+            "原料摩尔比_标准化": "Ga:Na = 27:73",
+            "助熔剂_对_溶质_摩尔比": 2.7,
+            "助熔剂家族标签": [
+              "Na_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "否",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": null,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 880.0,
+            "最高温段保温时间_h": 60.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": 850.0,
+            "低温段保温时间_h": 78.0,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Not specified",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "Hexagon crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_021",
+      "化学式": "Sr2NiWO6",
+      "结构原型": "tetragonal I4/m",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0025",
+          "来源文献ID": "10.1016/j.jcrysgro.2015.04.004",
+          "实验目的": "生长大尺寸且相纯的晶体，用于表征其成分、结构、热力学和磁性能",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Sr2NiWO6, SrCl2",
+            "助熔剂信息": "The use of waterfree SrCl fluxturnsouttobeth ekeyforthesuccessfulgrowthofSrNiWO singlecrystals",
+            "容器": "Platinum crucible",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "About7.5goftheSrNiWO polycrystallineprecursorsweremixed with 25g anhydrous SrCl",
+            "原料摩尔比_标准化": "Sr2NiWO6:SrCl2 = 1:10.8",
+            "助熔剂_对_溶质_摩尔比": 10.8,
+            "助熔剂家族标签": [
+              "alkali_halide",
+              "Sr_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "是",
+            "升温到次高温时间_h": 11.5,
+            "次高温段温度_摄氏": 600.0,
+            "次高温段保温时间_h": 2.0,
+            "升温到最高温时间_h": 10.0,
+            "最高温段保温温度_摄氏": 1100.0,
+            "最高温段保温时间_h": 6.0,
+            "降温速率_主降温_℃每小时": 2.0,
+            "降温时间_主降温_h": 125.0,
+            "低温段保温温度_摄氏": 25.0,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution",
+            "分离温度_摄氏": 25.0,
+            "晶体的进一步处理": "remaining traces of SrCl flux werewashed off with diluted (5–10%) nitricacid."
+          },
+          "晶体信息": {
+            "晶体形态结构": "octahedral shape with well pronounced faces",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_022",
+      "化学式": "FeBO3",
+      "结构原型": "calcite structure",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0026",
+          "来源文献ID": "10.1016/j.jcrysgro.2016.09.047",
+          "实验目的": "用于X射线同步辐射单色器及飞秒磁光学研究",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Fe2O3, B2O3, PbO, PbF2",
+            "助熔剂信息": "the M2O3–B2O3–(70 PbO–30 PbF2, wt%) solvents are determined",
+            "容器": "platinum crucible",
+            "籽晶": "controlled seeding technique",
+            "原料摩尔比_原文": "The Fe2O3 (22.5g), B2O3 (232.4g), PbO (136.6g), and PbF2 (58.5g) reagents were fused",
+            "原料摩尔比_标准化": "Fe2O3:B2O3:PbO:PbF2 = 1:23.7:4.34:1.70",
+            "助熔剂_对_溶质_摩尔比": 29.7,
+            "助熔剂家族标签": [
+              "Pb_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "是",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": 850.0,
+            "次高温段保温时间_h": null,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 1000.0,
+            "最高温段保温时间_h": null,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": ""
+          },
+          "分离与后处理": {
+            "分离方式": "Dissolution in acid",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "Not specified"
+          },
+          "晶体信息": {
+            "晶体形态结构": "bulk crystals",
+            "最大尺寸_mm": "",
+            "形貌标签": "bulk",
+            "是否单晶": true
+          }
+        }
+      ]
+    },
+    {
+      "材料ID": "mat_024",
+      "化学式": "β-NaGaO2",
+      "结构原型": "wurtzite-derived orthorhombic β-NaFeO2 structure",
+      "材料标签": [],
+      "相似度": 0.2,
+      "配方列表": [
+        {
+          "配方ID": "rec_0028",
+          "来源文献ID": "10.1016/j.jcrysgro.2018.09.034",
+          "实验目的": "获得β-NaGaO2单晶，以通过离子交换理解β-AgGaO2和β-CuGaO2的形成机制及性质",
+          "工艺配方": {
+            "生长方法": "Flux",
+            "原料": "Na2CO3, Ga2O3, PbO, B2O3",
+            "助熔剂信息": "the flux composition employed was 20B2O3–80PbO (in molar fraction)... mixed with 27 g (0.14 mol) of 20B2O3–80PbO flux.",
+            "容器": "platinum crucible",
+            "籽晶": "Not specified",
+            "原料摩尔比_原文": "7.95 g (0.075 mol) of Na2CO3 and 7.03 g (0.0375 mol) of Ga2O3 mixed with 27 g (0.14 mol) of 20B2O3–80PbO flux (solution B)",
+            "原料摩尔比_标准化": "Na:Ga:C = 2:1:1",
+            "助熔剂_对_溶质_摩尔比": 1.24,
+            "助熔剂家族标签": [
+              "Pb_flux",
+              "B_flux"
+            ]
+          },
+          "温度程序": {
+            "是否存在次高温预反应段": "是",
+            "升温到次高温时间_h": null,
+            "次高温段温度_摄氏": 400.0,
+            "次高温段保温时间_h": 1.0,
+            "升温到最高温时间_h": null,
+            "最高温段保温温度_摄氏": 1300.0,
+            "最高温段保温时间_h": 5.0,
+            "降温速率_主降温_℃每小时": null,
+            "降温时间_主降温_h": null,
+            "低温段保温温度_摄氏": null,
+            "低温段保温时间_h": null,
+            "冷却速率_至室温_标签": "炉冷"
+          },
+          "分离与后处理": {
+            "分离方式": "Washing",
+            "分离温度_摄氏": null,
+            "晶体的进一步处理": "The flux was removed from the obtained crystals by washing them with an acetic acid aqueous solution. ... CH3COOH (99.0%; Kishida Chemical Co., Ltd.) was used to remove flux from the crystals obtained."
+          },
+          "晶体信息": {
+            "晶体形态结构": "did not exhibit any characteristic shape... did not show preferential growth along any direction",
+            "最大尺寸_mm": "",
+            "形貌标签": "",
+            "是否单晶": true
+          }
+        }
+      ]
+    }
+  ]
+}
